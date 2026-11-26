@@ -1,0 +1,24 @@
+{
+  "content": {
+    "max_mentions": 1,
+    "similarity_max": 0.6,
+    "similarity_window": 50
+  },
+  "pace": {
+    "min_gap_s": 240,
+    "jitter_s": 120,
+    "hourly_cap": 12,
+    "per_target_daily_cap": 2
+  },
+  "backoff": {
+    "window_h": 24,
+    "min_decisive": 6,
+    "lane_min_decisive": 4,
+    "tiers": [[20, 2.0], [35, 3.0]]
+  },
+  "lanes": {
+    "default": {},
+    "mentions": {"per_target_daily_cap": 4, "link_allowlist": ["https://example.com/docs"]},
+    "outreach": {"per_target_daily_cap": 1, "similarity_max": 0.5, "min_gap_s": 600}
+  }
+}
